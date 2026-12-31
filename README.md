@@ -1,93 +1,108 @@
-<img align="right" width="350" src="https://www.edureka.co/blog/wp-content/uploads/2019/03/1blog-1-405x300.png">
+<div align="center">
 
-### Igor Monteiro - IT Specialist / Software Engineer
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2A43,55:1B6CA8,100:38BDF8&height=220&section=header&text=Igor%20Monteiro&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=IT%20Specialist%20%7C%20Software%20Engineer%20%7C%20Test%20Automation&descAlignY=58&descSize=16" alt="Igor Monteiro — IT Specialist, Software Engineer e Test Automation" />
+
+<a href="https://github.com/MonteiroIgor">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=1B6CA8&center=true&vCenter=true&width=760&height=42&lines=Software+Engineer+%7C+Test+Automation;Java+%E2%80%A2+Python+%E2%80%A2+TypeScript;IA+aplicada+%C3%A0+qualidade+de+software;Construindo+produtos+digitais+autorais;O+importante+%C3%A9+n%C3%A3o+parar" alt="Animação de digitação com as áreas de atuação de Igor Monteiro" />
+</a>
+
+<p>
+  <a href="https://www.linkedin.com/in/monteiro-igor/">
+    <img src="https://img.shields.io/badge/LinkedIn-monteiro--igor-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Igor Monteiro" />
+  </a>
+  <a href="https://github.com/MonteiroIgor?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-MonteiroIgor-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios de Igor Monteiro no GitHub" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=MonteiroIgor&label=Visitas%20ao%20perfil&color=1B6CA8&style=for-the-badge" alt="Contador de visitas ao perfil" />
+</p>
+
+</div>
+
+## Sobre mim
+
+Sou **Igor Monteiro**, IT Specialist / Software Engineer na **PagoNxt, uma empresa Santander**, bacharel em Sistemas de Informação e estudante de Engenharia de Software, em **João Pessoa — Paraíba**.
+
+Sou fascinado por programação e, principalmente, por **automação de testes**: construir a rede de segurança que permite entregar software com confiança e velocidade. Atualmente estudo **inteligência artificial aplicada à automação e à qualidade de software** — e, fora do trabalho, construo produtos digitais autorais, como o **Aquarela Convites**, uma plataforma de convites de casamento interativos em aquarela feita com React, TypeScript e Cloudflare.
+
+- 🔭 Foco atual: qualidade de software, automação de testes e IA aplicada a QA
+- 🌱 Sempre disposto a adquirir conhecimento — e a compartilhar o que aprendo
+- 🛠️ Projeto autoral em construção: convites digitais interativos com confirmação de presença em tempo real
+- 💬 Pergunte-me sobre Selenium, Rest Assured, Cucumber e estratégias de automação
+- ⚡ Lema: **o importante é não parar**
+
+## Stack
+
+**Linguagens e frameworks**
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,ts,js,react,django,vite,html,css&perline=9" alt="Java, Python, TypeScript, JavaScript, React, Django, Vite, HTML e CSS" />
+</div>
+
+**Qualidade e automação de testes**
+
+<div align="center">
+
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Rest Assured](https://img.shields.io/badge/Rest%20Assured-25A162?style=for-the-badge&logo=restassured&logoColor=white)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=black)
+![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-DD0031?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![JMeter](https://img.shields.io/badge/Apache%20JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
+
+</div>
+
+**DevOps, cloud e dados**
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=docker,jenkins,gitlab,githubactions,cloudflare,postgres,mysql,mongodb&perline=8" alt="Docker, Jenkins, GitLab, GitHub Actions, Cloudflare, PostgreSQL, MySQL e MongoDB" />
+  <br />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+</div>
+
+## Projetos em destaque
+
+| Projeto | O que é |
+| --- | --- |
+| [AutomatizandoRestAssured](https://github.com/MonteiroIgor/AutomatizandoRestAssured) | Estudos e implementação de testes de API em Java com Rest Assured e JUnit |
+| [SeleniumWebDriver](https://github.com/MonteiroIgor/SeleniumWebDriver) | Testes automatizados de interface com Selenium WebDriver |
+| [hexagonal-study](https://github.com/MonteiroIgor/hexagonal-study) | Estudos de arquitetura hexagonal em Java |
+| **Aquarela Convites** *(em construção)* | Plataforma autoral de convites de casamento interativos em aquarela — React, TypeScript, Vite, Cloudflare Pages + D1, com RSVP por família e painel dos noivos em tempo real |
+
+## GitHub em números
+
+<div align="center">
+
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=MonteiroIgor&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Igor Monteiro" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MonteiroIgor&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Linguagens mais usadas por Igor Monteiro" />
+
+<img src="https://streak-stats.demolab.com/?user=MonteiroIgor&theme=tokyonight&hide_border=true" alt="Sequência de contribuições de Igor Monteiro" />
+
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MonteiroIgor&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de atividade de Igor Monteiro no GitHub" />
+
+</div>
+
+## A cobrinha das contribuições 🐍
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MonteiroIgor/MonteiroIgor/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MonteiroIgor/MonteiroIgor/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Animação de uma cobra percorrendo o gráfico de contribuições de Igor Monteiro" src="https://raw.githubusercontent.com/MonteiroIgor/MonteiroIgor/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
 
 ---
 
-### Sobre mim
-- :earth_americas: João Pessoa - Paraíba
-- :man_technologist: Fascinado por programação e automação de testes
-- 💻 Atualmente estudando inteligência artificial e ferramentas para utilização em automação de testes.
-- 🌱 Sempre disposto a adquirir conhecimento
-- 👨🏾‍💻 O importante é não parar 
-- 🤝 Compartilhar conhecimento e fortalecer os vínculos com os amigos
+<div align="center">
 
----
+**Vamos trocar ideia sobre qualidade de software, automação ou produtos digitais?**
+<br />
+<a href="https://www.linkedin.com/in/monteiro-igor/">Me chama no LinkedIn</a> — compartilhar conhecimento fortalece os vínculos. 🤝
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,45:1B6CA8,100:0F2A43&height=110&section=footer" alt="" />
 
-### Onde me encontratar:
-[<img align="left" alt="codeSTACKr | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="codeSTACKr | GitLab" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gitlab.svg" />][gitlab]
-[<img align="left" alt="codeSTACKr | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-[<img align="left" alt="codeSTACKr | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-
-<br/>
-
----
-
-### Linguagens e Ferramentas:
-[<img align="left" alt="HTML5" width="35px" src="https://upload.wikimedia.org/wikipedia/it/thumb/2/2e/Java_Logo.svg/258px-Java_Logo.svg.png"/>][java]
-[<img align="left" alt="HTML5" width="35px" src="https://vignette.wikia.nocookie.net/lpunb/images/b/b1/Logo_Python.png/revision/latest/scale-to-width-down/180?cb=20130301171443">][python]
-[<img align="left" alt="HTML5" width="60px" src="https://cdn.iconscout.com/icon/free/png-256/django-13-1175187.png">][django]
-[<img align="left" alt="HTML5" width="110px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSef6u2SDZI2RvV0Z89ClQe7cRph4cNNjaKbg&usqp=CAU">][restassured]
-[<img align="left" alt="HTML5" width="60px" src="https://5.imimg.com/data5/PR/TC/MY-42773694/selenium-testing-training-500x500.png">][selenium]
-[<img align="left" alt="HTML5" width="100px" src="https://static.javatpoint.com/tutorial/cucumber/images/cucumber-testing-tutorial.png">][cucumber]
-[<img align="left" alt="Visual Studio Code" width="80px" src="https://miro.medium.com/max/800/1*LOFbTP2SxXcFpM_qTsUSuw.png" />][jenkins]
-[<img align="left" alt="HTML5" width="60px" src="https://www.ibm.com/blogs/cloud-computing/wp-content/uploads/2014/04/docker-logo-open-cloud.png" />][docker]
-[<img align="left" alt="HTML5" width="50px" src="https://miro.medium.com/max/340/1*HP0Qss6BAQcv0UbHb21YFQ.png">][gitlabci]
-[<img align="left" alt="HTML5" width="60px" src="https://miro.medium.com/max/460/1*ahIiDbsR6s9XgR45nJJ5DA.png">][junit]
-[<img align="left" alt="HTML5" width="100px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTHe0fn9Bp8q5iB_yhJOt35aZAD1yABrLjOAQ&usqp=CAU">][testng]
-[<img align="left" alt="HTML5" width="80px" src="https://s3.amazonaws.com/media-p.slid.es/uploads/327261/images/5065937/pm-logo-vert.png">][postman]
-[<img align="left" alt="HTML5" width="60px" src="https://svn.apache.org/repos/asf/jmeter/tags/v3_2/docs/images/jmeter_square.svg">][jmeter]
-[<img align="left" alt="HTML5" width="80px" src="https://miro.medium.com/max/3600/1*6ahbWjp_g9hqhaTDSJOL1Q.png">][javascript]
-[<img align="left" alt="HTML5" width="80px" src="https://www.opus-software.com.br/wp-content/uploads/2018/09/nodejs.jpg">][nodejs]
-
-
-<br/><br/><br/><br/><br/><br/><br/><br/><br/>
-
----
-
-### Banco de Dados:
-[<img align="left" alt="HTML5" width="110px" src="https://www.baaer.eu/wp-content/uploads/2018/07/Slide1.jpg">][oracle]
-[<img align="left" alt="HTML5" width="60px" src="https://logodownload.org/wp-content/uploads/2016/10/Microsoft-SQL-Server-Logo-1.png">][sqlserver]
-[<img align="left" alt="HTML5" width="80px" src="https://d1.awsstatic.com/asset-repository/products/amazon-rds/1024px-MySQL.ff87215b43fd7292af172e2a5d9b844217262571.png">][mysql]
-[<img align="left" alt="HTML5" width="60px" src="https://miro.medium.com/max/1400/0*z58cqZWxu2_4q5-g.jpg">][postgresql]
-[<img align="left" alt="HTML5" width="120px" src="https://nakedsecurity.sophos.com/wp-content/uploads/sites/2/2017/01/mongodb.png?w=775">][mongodb]
-
-
-<br/><br/><br/><br/>
-
----
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MonteiroIgor)](https://github.com/MonteiroIgor)
-<br/>
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=MonteiroIgor&show_icons=true&theme=dark)](https://github.com/MonteiroIgor)
-<br/>
-
-[linkedin]: https://www.linkedin.com/in/monteiro-igor/
-[gitlab]: https://gitlab.com/igormonteiro
-[gitlabci]: https://docs.gitlab.com/ee/ci/
-[instagram]: https://www.instagram.com/igor__monteiro/
-[twitter]: https://twitter.com/iggormontteiro
-[java]: https://docs.oracle.com/en/java/
-[selenium]: https://www.selenium.dev/documentation/en/
-[restassured]: https://rest-assured.io/
-[junit]: https://junit.org/
-[postman]: https://www.postman.com/
-[testng]: https://testng.org/doc/documentation-main.html
-[grid]: https://www.selenium.dev/documentation/en/
-[jmeter]: https://jmeter.apache.org/
-[cucumber]: https://cucumber.io/
-[python]: https://www.python.org/doc/
-[django]: https://docs.djangoproject.com/en/3.1/
-[maven]: https://maven.apache.org/guides/index.html
-[jenkins]: https://www.jenkins.io/doc/
-[docker]: https://docs.docker.com/
-[oracle]: https://docs.oracle.com/en/database/oracle/oracle-database/
-[mysql]: https://dev.mysql.com/doc/
-[postgresql]: https://www.postgresql.org/docs/
-[sqlserver]: https://docs.microsoft.com/pt-br/sql/sql-server/?view=sql-server-ver15
-[mongodb]: https://www.mongodb.com/
-[javascript]: https://pt.wikipedia.org/wiki/JavaScript
-[nodejs]: https://www.opus-software.com.br/node-js/
-
+</div>
