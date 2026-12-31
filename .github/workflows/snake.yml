@@ -5,9 +5,6 @@ on:
     # Todo dia às 03:17 UTC (00:17 em João Pessoa)
     - cron: "17 3 * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - master
 
 permissions:
   contents: write
