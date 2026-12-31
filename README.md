@@ -20,11 +20,11 @@
 
 ## Sobre mim
 
-Sou **Igor Monteiro**, IT Specialist / Software Engineer na **PagoNxt, uma empresa Santander**, bacharel em Sistemas de Informação e estudante de Engenharia de Software, em **João Pessoa — Paraíba**.
+Sou **Igor Monteiro**, IT Specialist / Software Engineer na **PagoNxt, uma empresa Santander**, bacharel em Sistemas de Informação e Pós-Graduado em Engenharia de Software, em **João Pessoa — Paraíba**.
 
 Sou fascinado por programação e, principalmente, por **automação de testes**: construir a rede de segurança que permite entregar software com confiança e velocidade. Atualmente estudo **inteligência artificial aplicada à automação e à qualidade de software** — e, fora do trabalho, construo produtos digitais autorais, como o **Aquarela Convites**, uma plataforma de convites de casamento interativos em aquarela feita com React, TypeScript e Cloudflare.
 
-- 🔭 Foco atual: qualidade de software, automação de testes e IA aplicada a QA
+- 🔭 Foco atual: qualidade de software, automação de testes, IA e engenharia de software
 - 🌱 Sempre disposto a adquirir conhecimento — e a compartilhar o que aprendo
 - 🛠️ Projeto autoral em construção: convites digitais interativos com confirmação de presença em tempo real
 - 💬 Pergunte-me sobre Selenium, Rest Assured, Cucumber e estratégias de automação
